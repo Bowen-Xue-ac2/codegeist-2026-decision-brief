@@ -1,0 +1,20 @@
+{
+  "name": "decision-brief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codegeist 2026 — Decision Brief for Business Teams (Forge app for Jira/Confluence)",
+  "scripts": {
+    "lint": "eslint src/**/*",
+    "test": "node --test test/brief.test.js"
+  },
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/bridge": "^7.5.1",
+    "@forge/resolver": "^1.6.0",
+    "@forge/ui": "^1.11.0",
+    "buffer": "^6.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "type": "module"
+}

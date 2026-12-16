@@ -1,0 +1,23 @@
+modules:
+  jira:issuePanel:
+    - key: decision-brief-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: Decision Brief
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  function:
+    - key: resolver
+      handler: index.handler
+app:
+  # Replace after `forge register` / first deploy
+  id: ari:cloud:ecosystem::app/PLACEHOLDER-DECISION-BRIEF
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    - read:jira-work
+    - read:confluence-content.summary
+    - read:confluence-content.permission
